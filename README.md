@@ -12,10 +12,7 @@
 
 <div align="center">
 
- ### 🌱 Currently Learning
-- **Algorithms & Data Structures** with Java (Solving coding test problems daily)
-- **Deep Learning & Linear Algebra** fundamentals using Python & Google Colab
-- **Database Modeling & SQL (SQLD)** for backend and RAG system foundations
+ - 🌱 **Currently Learning:** Java Algorithms, Deep Learning (Python/Colab), SQL & Database (SQLD)
 
  </div>
 
