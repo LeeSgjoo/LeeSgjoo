@@ -35,5 +35,5 @@
 <h2 align="center">🌊 Stacks 🌊</h2>
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=java,spring,mysql,react,py,c,cpp,docker&perline=4" />
+    <img src="https://skillicons.dev/icons?i=java,spring,mysql,react,py,c,cpp,docker" />
 </div>
